@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Dmitriy Tkachov — Senior Software Engineer: architecture, application security, cloud, AI agents.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dmitriy Tkachov — Senior Software Engineer</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<div class="toolbar">
+  <a href="#" onclick="window.print();return false">Download PDF</a>
+  <div class="lang"><a class="on" href="index.html">EN</a><a href="uk.html">UA</a></div>
+</div>
+
+<div class="page">
+
+  <header class="hero">
+    <h1>Dmitriy Tkachov</h1>
+    <p class="role"><b>Senior Software Engineer</b> · Architecture · AppSec · Cloud · LLM agents</p>
+    <div class="contacts">
+      <a href="mailto:dtkachov.work@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>dtkachov.work@gmail.com</a>
+      <a href="https://www.linkedin.com/in/dmytro-tkachov-b93416198"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
+      <a href="https://wa.me/48576982508"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>WhatsApp</a>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Wrocław, Poland · remote</span>
+    </div>
+  </header>
+
+  <div class="body">
+    <main>
+
+      <section class="summary">
+        <h2>Summary</h2>
+        <p>Senior engineer, 6+ years in production. I own architecture end to end: TypeScript/Node.js backends, AWS and infrastructure as code, CI/CD, application security and AI agents.</p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="job-head">
+          <h3>Senior Full-Stack Engineer <span>· Codica</span></h3>
+          <time>Jul 2020 – Present · Remote</time>
+        </div>
+        <p class="job-sub">Grew from junior to senior. Lead engineer at the company.</p>
+
+        <div class="track t-sec">
+          <div class="track-head"><span class="badge">Security</span><h4>Incident response · secure CI · vulnerability management</h4><small>Oct 2026 – now</small></div>
+          <div class="case">
+            <div class="case-title"><b>Incident response: hosting provider breach, secrets exposed</b><span class="tag">plan on day 0</span></div>
+            <dl class="prr">
+              <dt>Scope</dt><dd>All production and staging secrets treated as leaked.</dd>
+              <dt>Approach</dt><dd>Ranked each secret by what an attacker could do with it; revoked or cut to least privilege at once; rotation after the provider’s all-clear, so new secrets would not leak the same way.</dd>
+              <dt>Result</dt><dd>Access cut to the minimum, databases closed from the public network, secrets moved to <strong>AWS SSM + KMS</strong>.</dd>
+            </dl>
+          </div>
+          <ul class="points">
+            <li><strong>CI security that scanned nothing:</strong> found checks that always passed and never failed a build; replaced them with secret and dependency scanning on every branch.</li>
+            <li><strong>Company security rollout:</strong> secrets, dependencies, SAST, AWS posture, DAST on staging only; report-only first, then blocking.</li>
+            <li><strong>Vulnerability management, ~9 repos:</strong> priorities with deadlines, one documented decision per finding.</li>
+            <li><strong>AI triage of dependency updates</strong> by severity and by whether the vulnerable code is actually used.</li>
+          </ul>
+        </div>
+
+        <div class="track t-cost">
+          <div class="track-head"><span class="badge">Cost &amp; Cloud</span><h4>AWS exit · cost review · migrations</h4><small>2025 – 2026</small></div>
+          <ul class="points">
+            <li><strong>Internal platform off AWS:</strong> moved to Railway with a full decommission of old resources; found a cross-region database placement that doubled latency.</li>
+            <li><strong>Cost review for the CEO</strong> from AWS billing and metrics: found a CI runner leak, confirmed Spot, rejected down-sizing based on CPU data, proposed moving GitLab to Hetzner.</li>
+            <li><strong>Company CMS to Railway:</strong> CI deploys, staging that sleeps off-hours, daily off-site backups.</li>
+            <li><strong>Own image pipeline</strong> on AWS Lambda + CloudFront (Terraform) replaced a paid service. Moved a client from AWS to Hetzner with Docker + Traefik.</li>
+          </ul>
+        </div>
+
+        <div class="track t-arch">
+          <div class="track-head"><span class="badge">Architecture</span><h4>ADLC · agent-driven delivery</h4><small>Oct 2026 – now</small></div>
+          <div class="case">
+            <div class="case-title"><b>ADLC: from client brief to release on agents</b><span class="tag">co-designed with a colleague</span></div>
+            <dl class="prr">
+              <dt>Scope</dt><dd>PM, tech lead, developer, QA and designer each work with their own agent.</dd>
+              <dt>My part</dt><dd>Architecture and principles, curating the build, red-team review.</dd>
+              <dt>Design</dt><dd>Git as the single source of truth; a deterministic board without LLM; hard boundaries instead of instructions; spec first, then code; a blind AI reviewer; human sign-off at each phase; new checks report first, then block.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="track t-ai">
+          <div class="track-head"><span class="badge">AI products</span><h4>MCP · RAG · agents</h4></div>
+          <div class="case">
+            <div class="case-title"><b>AI content platform (GEO)</b><span class="tag">Dec 2026 · solo · pilot</span></div>
+            <dl class="prr">
+              <dt>Build</dt><dd>One core behind a CLI, an MCP server and Claude Code skills; deterministic content linting; a review board for the team.</dd>
+              <dt>Guards</dt><dd>Every change is a proposal with before / after, confirmed by a person, checked against live content, logged and reversible.</dd>
+              <dt>Result</dt><dd>PRD, 21 ADRs and MVP in one week; in pilot on production content.</dd>
+            </dl>
+          </div>
+          <ul class="points">
+            <li><strong>Sales agent on the company website (prod):</strong> RAG with tool calls (case studies, lead form), links validated against sources, a chat digest to presales.</li>
+          </ul>
+        </div>
+
+        <div class="track t-cost">
+          <div class="track-head"><span class="badge">Platform</span><h4>Kubernetes on AWS · GitOps · observability</h4></div>
+          <ul class="points">
+            <li><strong>Kubernetes on AWS, fully as code:</strong> OpenTofu, Helm, ArgoCD GitOps, keyless CI (OIDC), event-driven services, metrics, logs and traces.</li>
+            <li><strong>Software supply-chain gate:</strong> secret and vulnerability scanning, SBOM, a minimal base image without CVEs.</li>
+          </ul>
+        </div>
+
+        <div class="track t-arch">
+          <div class="track-head"><span class="badge">Backend</span><h4>NestJS · services · integrations</h4></div>
+          <ul class="points">
+            <li><strong>NestJS boilerplate:</strong> collected solutions proven in production into a starter for company and own projects; Clean Architecture with a domain core independent of the framework; auth with 2FA, storage, search, logging and API docs ready; providers swappable behind interfaces.</li>
+            <li><strong>Bun boilerplate:</strong> a Bun + Elysia starter for light, fast services; domain modules built as plugin → service → repository, a separate infrastructure layer (database, cache, storage, payments, search, WebSocket); OAuth auth, background jobs, health checks, unit and integration tests.</li>
+            <li><strong>Clean Architecture and DDD:</strong> NestJS backends with a domain core, use-cases and infrastructure adapters; frontend split into domains with separate data and logic layers.</li>
+            <li><strong>Business logic in Postgres:</strong> functions and triggers for atomic multi-step changes, access control by row-level security (Supabase).</li>
+            <li><strong>Payments on Stripe Connect:</strong> escrow, payouts, subscriptions, splitting funds between participants; idempotent webhook processing.</li>
+            <li><strong>Real time and search:</strong> WebSocket chat, full-text search, document recognition; performance profiling with flame graphs.</li>
+            <li><strong>Monolith → services</strong> over RabbitMQ together with a partner team; proposed extracting isolated domains.</li>
+            <li><strong>ORM evolution TypeORM → Prisma → Drizzle:</strong> own research and performance tests at each step, then the migrations.</li>
+            <li>Integration with a poorly documented government API through reverse engineering.</li>
+          </ul>
+        </div>
+
+        <div class="track t-lead">
+          <div class="track-head"><span class="badge">Leadership</span><h4>Process · tooling · people</h4></div>
+          <ul class="points">
+            <li>Presales technical analysis: scope, risks, estimates.</li>
+            <li>Team’s AI way of working: agent permission rules and shared skills.</li>
+            <li>Internal tools: time-tracking API and AI client reports; a Go CLI that drafts time entries from git.</li>
+            <li>Tech interviews, code review; company Node.js standards.</li>
+          </ul>
+        </div>
+
+      </section>
+
+    </main>
+
+    <aside>
+
+      <section>
+        <h2>Skills</h2>
+        <div class="skill-group"><h5>Security</h5><div class="tags"><span class="key">Incident response</span><span>IAM · SSM · KMS</span><span>SAST · DAST</span><span>Vulnerability management</span><span>Supply chain</span></div></div>
+        <div class="skill-group"><h5>AI engineering</h5><div class="tags"><span class="key">AI agents</span><span>MCP</span><span>RAG</span><span>Claude Code</span></div></div>
+        <div class="skill-group"><h5>Cloud &amp; platform</h5><div class="tags"><span class="key">AWS</span><span>Terraform / OpenTofu</span><span>Docker</span><span>Kubernetes</span><span>ArgoCD</span><span>GitLab CI</span><span>GitHub Actions</span></div></div>
+        <div class="skill-group"><h5>Backend</h5><div class="tags"><span class="key">TypeScript / Node.js</span><span>NestJS</span><span>Go</span><span>PostgreSQL</span><span>Supabase</span><span>Redis</span><span>RabbitMQ</span><span>Stripe Connect</span></div></div>
+        <div class="skill-group"><h5>Architecture</h5><div class="tags"><span class="key">Clean Architecture · ports &amp; adapters</span><span>DDD</span><span>Event-driven</span><span>State machine</span><span>Outbox</span><span>Idempotency</span><span>Optimistic concurrency</span><span>ADR</span></div></div>
+        <div class="skill-group"><h5>Design patterns</h5><div class="tags"><span class="key">Repository</span><span>Adapter</span><span>Strategy</span><span>Template Method</span><span>Builder</span><span>Factory</span><span>Chain of Responsibility</span><span>Observer</span></div></div>
+        <div class="skill-group"><h5>Team</h5><div class="tags"><span class="key">Mentoring</span><span>Code review</span><span>Tech interviews</span><span>Presales</span></div></div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="facts"><div><b>BSc Computer Science</b>National Aerospace University “KhAI”, 2021</div></div>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <div class="lvl">English · B1+ <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="lvl">Ukrainian · native <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+      </section>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

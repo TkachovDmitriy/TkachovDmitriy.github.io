@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Dmitriy Tkachov — Senior Software Engineer: architecture, application security, cloud, AI agents.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дмитро Ткачов — Senior Software Engineer</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<div class="toolbar">
+  <a href="#" onclick="window.print();return false">Завантажити PDF</a>
+  <div class="lang"><a href="index.html">EN</a><a class="on" href="uk.html">UA</a></div>
+</div>
+
+<div class="page">
+
+  <header class="hero">
+    <h1>Дмитро Ткачов</h1>
+    <p class="role"><b>Senior Software Engineer</b> · Архітектура · AppSec · Cloud · LLM-агенти</p>
+    <div class="contacts">
+      <a href="mailto:dtkachov.work@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>dtkachov.work@gmail.com</a>
+      <a href="https://www.linkedin.com/in/dmytro-tkachov-b93416198"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
+      <a href="https://wa.me/48576982508"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>WhatsApp</a>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Вроцлав, Польща · віддалено</span>
+    </div>
+  </header>
+
+  <div class="body">
+    <main>
+
+      <section class="summary">
+        <h2>Про мене</h2>
+        <p>Senior-інженер, 6+ років у продакшені. Відповідаю за архітектуру від і до: бекенди на TypeScript/Node.js, AWS та інфраструктура як код, CI/CD, безпека застосунків і AI-агенти.</p>
+      </section>
+
+      <section>
+        <h2>Досвід</h2>
+        <div class="job-head">
+          <h3>Senior Full-Stack Engineer <span>· Codica</span></h3>
+          <time>липень 2020 – зараз · віддалено</time>
+        </div>
+        <p class="job-sub">Пройшов шлях від junior до senior. Провідний інженер компанії.</p>
+
+        <div class="track t-sec">
+          <div class="track-head"><span class="badge">Безпека</span><h4>Реагування на інциденти · безпечний CI · вразливості</h4><small>жовт. 2026 – зараз</small></div>
+          <div class="case">
+            <div class="case-title"><b>Реагування на інцидент: злам хостинг-провайдера, витік секретів</b><span class="tag">план у день інциденту</span></div>
+            <dl class="prr">
+              <dt>Обсяг</dt><dd>Усі секрети prod і staging вважаються злитими.</dd>
+              <dt>Підхід</dt><dd>Оцінив кожен секрет за тим, що зловмисник може з ним зробити; одразу відкликав або урізав до мінімальних прав; ротація після підтвердження від провайдера, щоб нові секрети не витекли так само.</dd>
+              <dt>Результат</dt><dd>Доступи урізано до мінімуму, бази закрито від публічної мережі, секрети перенесено в <strong>AWS SSM + KMS</strong>.</dd>
+            </dl>
+          </div>
+          <ul class="points">
+            <li><strong>Безпека в CI, що нічого не сканувала:</strong> знайшов перевірки, які завжди проходили і ніколи не зупиняли збірку; замінив їх на сканування секретів і залежностей на всіх гілках.</li>
+            <li><strong>Впровадження безпеки в компанії:</strong> секрети, залежності, SAST, перевірка AWS, DAST лише на staging; спершу звіти, потім блокування.</li>
+            <li><strong>Керування вразливостями, ~9 репозиторіїв:</strong> пріоритети з термінами, задокументоване рішення по кожній знахідці.</li>
+            <li><strong>AI-розбір оновлень залежностей</strong> за критичністю і за тим, чи вразливий код справді використовується.</li>
+          </ul>
+        </div>
+
+        <div class="track t-cost">
+          <div class="track-head"><span class="badge">Витрати й хмара</span><h4>Вихід з AWS · аудит витрат · міграції</h4><small>2025 – 2026</small></div>
+          <ul class="points">
+            <li><strong>Внутрішня платформа з AWS:</strong> переніс на Railway з повним виведенням старих ресурсів; знайшов базу в іншому регіоні, через яку затримка зросла вдвічі.</li>
+            <li><strong>Аудит витрат для CEO</strong> за рахунками й метриками AWS: знайшов витік CI-раннера, перевірив Spot, на даних CPU відхилив зменшення інстансів, запропонував перенести GitLab на Hetzner.</li>
+            <li><strong>CMS компанії на Railway:</strong> деплой через CI, staging засинає в неробочий час, щоденні бекапи на окреме сховище.</li>
+            <li><strong>Власний пайплайн зображень</strong> на AWS Lambda + CloudFront (Terraform) замість платного сервісу. Переніс клієнтський проєкт з AWS на Hetzner (Docker + Traefik).</li>
+          </ul>
+        </div>
+
+        <div class="track t-arch">
+          <div class="track-head"><span class="badge">Архітектура</span><h4>ADLC · розробка на агентах</h4><small>жовт. 2026 – зараз</small></div>
+          <div class="case">
+            <div class="case-title"><b>ADLC: від брифу клієнта до релізу на агентах</b><span class="tag">дизайн разом з колегою</span></div>
+            <dl class="prr">
+              <dt>Обсяг</dt><dd>PM, тех лід, розробник, QA і дизайнер працюють кожен зі своїм агентом.</dd>
+              <dt>Моя роль</dt><dd>Архітектура і принципи, кураторство розробки, red-team рев'ю.</dd>
+              <dt>Дизайн</dt><dd>Git як єдине джерело правди; детермінована дошка без LLM; жорсткі межі замість інструкцій; спершу специфікація, потім код; «сліпий» AI-рев'юер; людина підписує кожну фазу; нові перевірки спершу звітують, потім блокують.</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="track t-ai">
+          <div class="track-head"><span class="badge">AI-продукти</span><h4>MCP · RAG · агенти</h4></div>
+          <div class="case">
+            <div class="case-title"><b>AI-платформа контенту (GEO)</b><span class="tag">груд. 2026 · сам · пілот</span></div>
+            <dl class="prr">
+              <dt>Збірка</dt><dd>Одне ядро для CLI, MCP-сервера і Claude Code skills; детермінована перевірка контенту; дошка для рев'ю командою.</dd>
+              <dt>Захист</dt><dd>Кожна зміна — пропозиція з before / after, яку підтверджує людина; перед записом звіряється з живим контентом, логується і відкочується.</dd>
+              <dt>Результат</dt><dd>PRD, 21 ADR і MVP за тиждень; пілот на продакшн-контенті.</dd>
+            </dl>
+          </div>
+          <ul class="points">
+            <li><strong>Sales-агент на сайті компанії (прод):</strong> RAG з tool calls (кейси, форма заявки), посилання перевіряються за джерелами, підсумок розмови йде пресейлам.</li>
+          </ul>
+        </div>
+
+        <div class="track t-cost">
+          <div class="track-head"><span class="badge">Платформа</span><h4>Kubernetes на AWS · GitOps · моніторинг</h4></div>
+          <ul class="points">
+            <li><strong>Kubernetes на AWS повністю як код:</strong> OpenTofu, Helm, ArgoCD GitOps, CI без ключів (OIDC), event-driven сервіси, метрики, логи і трейси.</li>
+            <li><strong>Захист supply chain:</strong> сканування секретів і вразливостей, SBOM, мінімальний базовий образ без CVE.</li>
+          </ul>
+        </div>
+
+        <div class="track t-arch">
+          <div class="track-head"><span class="badge">Бекенд</span><h4>NestJS · сервіси · інтеграції</h4></div>
+          <ul class="points">
+            <li><strong>NestJS boilerplate:</strong> зібрав перевірені в продакшені рішення в шаблон для швидкого старту проєктів компанії і власних; Clean Architecture з доменним ядром, незалежним від фреймворку; готові автентифікація з 2FA, сховище, пошук, логування і документація API; провайдери змінні за інтерфейсами.</li>
+            <li><strong>Bun boilerplate:</strong> шаблон на Bun + Elysia для легких і швидких сервісів; доменні модулі за схемою plugin → service → repository, окремий шар інфраструктури (БД, кеш, сховище, платежі, пошук, WebSocket); автентифікація з OAuth, фонові задачі, health check, unit- та інтеграційні тести.</li>
+            <li><strong>Clean Architecture і DDD:</strong> NestJS-бекенди з доменним ядром, use-cases і адаптерами інфраструктури; фронтенд розбитий на домени з окремими шарами даних і логіки.</li>
+            <li><strong>Бізнес-логіка в Postgres:</strong> функції й тригери для атомарних багатокрокових змін, контроль доступу через row-level security (Supabase).</li>
+            <li><strong>Платежі на Stripe Connect:</strong> escrow, виплати, підписки, розподіл коштів між учасниками; ідемпотентна обробка вебхуків.</li>
+            <li><strong>Реальний час і пошук:</strong> WebSocket-чат, повнотекстовий пошук, розпізнавання документів; профілювання продуктивності через flame graphs.</li>
+            <li><strong>Моноліт → сервіси</strong> на RabbitMQ разом з партнерською командою; пропонував виносити ізольовані домени.</li>
+            <li><strong>Еволюція ORM TypeORM → Prisma → Drizzle:</strong> власне дослідження і тести продуктивності на кожному кроці, потім міграції.</li>
+            <li>Інтеграція з погано задокументованим державним API через реверс-інжиніринг.</li>
+          </ul>
+        </div>
+
+        <div class="track t-lead">
+          <div class="track-head"><span class="badge">Лідерство</span><h4>Процес · інструменти · люди</h4></div>
+          <ul class="points">
+            <li>Технічний пресейл-аналіз: обсяг, ризики, оцінки.</li>
+            <li>AI-підхід команди: правила прав для агентів і спільні скіли.</li>
+            <li>Внутрішні інструменти: API обліку часу і AI-звіти для клієнтів; Go CLI, що формує записи часу з git.</li>
+            <li>Технічні співбесіди, код-рев'ю; стандарти Node.js компанії.</li>
+          </ul>
+        </div>
+
+      </section>
+
+    </main>
+
+    <aside>
+
+      <section>
+        <h2>Навички</h2>
+        <div class="skill-group"><h5>Безпека</h5><div class="tags"><span class="key">Реагування на інциденти</span><span>IAM · SSM · KMS</span><span>SAST · DAST</span><span>Керування вразливостями</span><span>Supply chain</span></div></div>
+        <div class="skill-group"><h5>AI-інженерія</h5><div class="tags"><span class="key">AI-агенти</span><span>MCP</span><span>RAG</span><span>Claude Code</span></div></div>
+        <div class="skill-group"><h5>Хмара і платформа</h5><div class="tags"><span class="key">AWS</span><span>Terraform / OpenTofu</span><span>Docker</span><span>Kubernetes</span><span>ArgoCD</span><span>GitLab CI</span><span>GitHub Actions</span></div></div>
+        <div class="skill-group"><h5>Бекенд</h5><div class="tags"><span class="key">TypeScript / Node.js</span><span>NestJS</span><span>Go</span><span>PostgreSQL</span><span>Supabase</span><span>Redis</span><span>RabbitMQ</span><span>Stripe Connect</span></div></div>
+        <div class="skill-group"><h5>Архітектура</h5><div class="tags"><span class="key">Clean Architecture · ports &amp; adapters</span><span>DDD</span><span>Event-driven</span><span>State machine</span><span>Outbox</span><span>Idempotency</span><span>Optimistic concurrency</span><span>ADR</span></div></div>
+        <div class="skill-group"><h5>Патерни проєктування</h5><div class="tags"><span class="key">Repository</span><span>Adapter</span><span>Strategy</span><span>Template Method</span><span>Builder</span><span>Factory</span><span>Chain of Responsibility</span><span>Observer</span></div></div>
+        <div class="skill-group"><h5>Команда</h5><div class="tags"><span class="key">Менторство</span><span>Код-рев'ю</span><span>Технічні співбесіди</span><span>Пресейл</span></div></div>
+      </section>
+
+      <section>
+        <h2>Освіта</h2>
+        <div class="facts"><div><b>Бакалавр комп'ютерних наук</b>Національний аерокосмічний університет «ХАІ», 2021</div></div>
+      </section>
+
+      <section>
+        <h2>Мови</h2>
+        <div class="lvl">Англійська · B1+ <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div class="lvl">Українська · рідна <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+      </section>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

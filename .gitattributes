@@ -1,0 +1,3 @@
+# Keep this site out of the GitHub language stats (profile top-languages card)
+*.html linguist-documentation
+*.css linguist-documentation
