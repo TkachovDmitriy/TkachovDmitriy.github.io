@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="Dmitriy Tkachov — Senior Software Engineer: architecture, application security, cloud, AI agents.">
+<meta name="description" content="Dmitriy Tkachov — Senior Software Engineer: architecture, cloud, security, AI agents.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dmitriy Tkachov — Senior Software Engineer</title>
 <link rel="stylesheet" href="cv.css">
@@ -18,7 +18,7 @@
 
   <header class="hero">
     <h1>Dmitriy Tkachov</h1>
-    <p class="role"><b>Senior Software Engineer</b> · Architecture · AppSec · Cloud · LLM agents</p>
+    <p class="role"><b>Senior Software Engineer</b> · Cloud · Security · AI agents</p>
     <div class="contacts">
       <a href="mailto:dtkachov.work@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>dtkachov.work@gmail.com</a>
       <a href="https://www.linkedin.com/in/dmytro-tkachov-b93416198"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
@@ -32,16 +32,26 @@
 
       <section class="summary">
         <h2>Summary</h2>
-        <p>Senior engineer, 6+ years in production. I own architecture end to end: TypeScript/Node.js backends, AWS and infrastructure as code, CI/CD, application security and AI agents.</p>
+        <p>Senior engineer, 6+ years in production. I own architecture end to end: TypeScript/Node.js backends, AWS and infrastructure as code, CI/CD, application security and AI agents. Tech lead on client projects: architecture, planning and estimates, the team and the client.</p>
       </section>
 
       <section>
         <h2>Experience</h2>
         <div class="job-head">
-          <h3>Senior Full-Stack Engineer <span>· Codica</span></h3>
+          <h3>Senior Software Engineer <span>· Codica</span></h3>
           <time>Jul 2020 – Present · Remote</time>
         </div>
-        <p class="job-sub">Grew from junior to senior. Lead engineer at the company.</p>
+        <p class="job-sub">Grew from junior to senior. Lead engineer at the company. 10+ client projects across different domains.</p>
+
+        <div class="track t-lead">
+          <div class="track-head"><span class="badge">Leadership</span><h4>Tech lead · clients · people</h4></div>
+          <ul class="points">
+            <li><strong>Tech lead on client projects:</strong> own the architecture decisions; feature plans, task breakdown and estimates; delegate tasks and review code; mentor developers on the project.</li>
+            <li><strong>Client-facing and presales:</strong> scope, risks, estimates; recommend the architecture and explain the trade-offs, why this option is better for their product and budget.</li>
+            <li>Team’s AI way of working (agent permissions, shared skills); internal tools that optimize company processes.</li>
+            <li>Tech interviews; company Node.js standards.</li>
+          </ul>
+        </div>
 
         <div class="track t-sec">
           <div class="track-head"><span class="badge">Security</span><h4>Incident response · secure CI · vulnerability management</h4><small>Oct 2026 – now</small></div>
@@ -65,7 +75,7 @@
           <div class="track-head"><span class="badge">Cost &amp; Cloud</span><h4>AWS exit · cost review · migrations</h4><small>2025 – 2026</small></div>
           <ul class="points">
             <li><strong>Internal platform off AWS:</strong> moved to Railway with a full decommission of old resources; found a cross-region database placement that doubled latency.</li>
-            <li><strong>Cost review for the CEO</strong> from AWS billing and metrics: found a CI runner leak, confirmed Spot, rejected down-sizing based on CPU data, proposed moving GitLab to Hetzner.</li>
+            <li><strong>Cost review for the CEO</strong> from AWS billing and metrics: found a CI runner leak (one month cost 10× the normal ~$5), confirmed Spot, rejected down-sizing based on CPU data; proposed moving GitLab to Hetzner, saving ~$350–1,000 a year.</li>
             <li><strong>Company CMS to Railway:</strong> CI deploys, staging that sleeps off-hours, daily off-site backups.</li>
             <li><strong>Own image pipeline</strong> on AWS Lambda + CloudFront (Terraform) replaced a paid service. Moved a client from AWS to Hetzner with Docker + Traefik.</li>
           </ul>
@@ -81,6 +91,9 @@
               <dt>Design</dt><dd>Git as the single source of truth; a deterministic board without LLM; hard boundaries instead of instructions; spec first, then code; a blind AI reviewer; human sign-off at each phase; new checks report first, then block.</dd>
             </dl>
           </div>
+          <ul class="points">
+            <li><strong>BMAD method on 6+ projects:</strong> spec-driven AI development: brainstorm → PRD → architecture and ADRs → stories, then agents implement within the plan.</li>
+          </ul>
         </div>
 
         <div class="track t-ai">
@@ -111,7 +124,7 @@
           <ul class="points">
             <li><strong>NestJS boilerplate:</strong> collected solutions proven in production into a starter for company and own projects; Clean Architecture with a domain core independent of the framework; auth with 2FA, storage, search, logging and API docs ready; providers swappable behind interfaces.</li>
             <li><strong>Bun boilerplate:</strong> a Bun + Elysia starter for light, fast services; domain modules built as plugin → service → repository, a separate infrastructure layer (database, cache, storage, payments, search, WebSocket); OAuth auth, background jobs, health checks, unit and integration tests.</li>
-            <li><strong>Clean Architecture and DDD:</strong> NestJS backends with a domain core, use-cases and infrastructure adapters; frontend split into domains with separate data and logic layers.</li>
+            <li><strong>Clean Architecture and DDD:</strong> NestJS backends with a domain core, use-cases and infrastructure adapters.</li>
             <li><strong>Business logic in Postgres:</strong> functions and triggers for atomic multi-step changes, access control by row-level security (Supabase).</li>
             <li><strong>Payments on Stripe Connect:</strong> escrow, payouts, subscriptions, splitting funds between participants; idempotent webhook processing.</li>
             <li><strong>Real time and search:</strong> WebSocket chat, full-text search, document recognition; performance profiling with flame graphs.</li>
@@ -121,13 +134,14 @@
           </ul>
         </div>
 
-        <div class="track t-lead">
-          <div class="track-head"><span class="badge">Leadership</span><h4>Process · tooling · people</h4></div>
+        <div class="track t-arch">
+          <div class="track-head"><span class="badge">Frontend</span><h4>React · Next.js · architecture</h4></div>
           <ul class="points">
-            <li>Presales technical analysis: scope, risks, estimates.</li>
-            <li>Team’s AI way of working: agent permission rules and shared skills.</li>
-            <li>Internal tools: time-tracking API and AI client reports; a Go CLI that drafts time entries from git.</li>
-            <li>Tech interviews, code review; company Node.js standards.</li>
+            <li><strong>Feature-Sliced Design on Next.js:</strong> layered frontend (app → widgets → features → entities → shared) with strict import rules; prompts that keep AI agents inside the structure.</li>
+            <li><strong>Domain-driven frontend:</strong> 20 domains, each with its own api, queries, logic and UI layers; database calls only through a repository layer.</li>
+            <li><strong>Server state on TanStack Query:</strong> query-key factories, optimistic updates with rollback, cursor pagination, prefetching to avoid request waterfalls.</li>
+            <li><strong>UI on shadcn/ui + Tailwind:</strong> shared tokens and components; role-based UI always backed by server-side access rules.</li>
+            <li><strong>Frontend standards for AI coding:</strong> wrote the rules agents follow: layers, naming, error and loading states, patterns.</li>
           </ul>
         </div>
 
@@ -140,9 +154,10 @@
       <section>
         <h2>Skills</h2>
         <div class="skill-group"><h5>Security</h5><div class="tags"><span class="key">Incident response</span><span>IAM · SSM · KMS</span><span>SAST · DAST</span><span>Vulnerability management</span><span>Supply chain</span></div></div>
-        <div class="skill-group"><h5>AI engineering</h5><div class="tags"><span class="key">AI agents</span><span>MCP</span><span>RAG</span><span>Claude Code</span></div></div>
+        <div class="skill-group"><h5>AI engineering</h5><div class="tags"><span class="key">AI agents</span><span>MCP</span><span>RAG</span><span>Claude Code</span><span>BMAD method</span></div></div>
         <div class="skill-group"><h5>Cloud &amp; platform</h5><div class="tags"><span class="key">AWS</span><span>Terraform / OpenTofu</span><span>Docker</span><span>Kubernetes</span><span>ArgoCD</span><span>GitLab CI</span><span>GitHub Actions</span></div></div>
         <div class="skill-group"><h5>Backend</h5><div class="tags"><span class="key">TypeScript / Node.js</span><span>NestJS</span><span>Go</span><span>PostgreSQL</span><span>Supabase</span><span>Redis</span><span>RabbitMQ</span><span>Stripe Connect</span></div></div>
+        <div class="skill-group"><h5>Frontend</h5><div class="tags"><span class="key">React</span><span>Next.js</span><span>Gatsby</span><span>Astro</span><span>TanStack Query</span><span>shadcn/ui</span><span>Tailwind</span><span>Feature-Sliced Design</span></div></div>
         <div class="skill-group"><h5>Architecture</h5><div class="tags"><span class="key">Clean Architecture · ports &amp; adapters</span><span>DDD</span><span>Event-driven</span><span>State machine</span><span>Outbox</span><span>Idempotency</span><span>Optimistic concurrency</span><span>ADR</span></div></div>
         <div class="skill-group"><h5>Design patterns</h5><div class="tags"><span class="key">Repository</span><span>Adapter</span><span>Strategy</span><span>Template Method</span><span>Builder</span><span>Factory</span><span>Chain of Responsibility</span><span>Observer</span></div></div>
         <div class="skill-group"><h5>Team</h5><div class="tags"><span class="key">Mentoring</span><span>Code review</span><span>Tech interviews</span><span>Presales</span></div></div>

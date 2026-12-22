@@ -188,7 +188,7 @@ aside section + section { margin-top: 26px; }
 @page :first { margin-top: 0; }
 @media print {
   html, body { background: #fff; padding: 0; }
-  body { font-size: 10pt; }
+  body { font-size: 9.5pt; }
   .toolbar { display: none; }
   .page { box-shadow: none; border-radius: 0; max-width: none; overflow: visible; }
   .hero { padding: 26px 34px 22px; }
@@ -198,7 +198,11 @@ aside section + section { margin-top: 26px; }
   .body::after { content: ""; display: block; clear: both; }
   aside { float: right; width: 254px; box-sizing: border-box; border-left: 0; background: none; padding: 22px 28px 20px 8px; }
   main { float: left; width: calc(100% - 254px); box-sizing: border-box; padding: 22px 16px 20px 34px; }
-  .track { break-inside: auto; }
+  .track { break-inside: auto; margin-top: 16px; }
+  section + section { margin-top: 20px; }
+  .points li { margin-top: 4px; }
+  .case { margin-top: 10px; padding-top: 10px; padding-bottom: 10px; }
+  .body::after { height: 0; }
   .track-head, h2, .job-head { break-after: avoid; }
   .case, .points li, .skill-group { break-inside: avoid; }
   a { color: inherit; }
